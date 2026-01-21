@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManagerStoreApp-Proiect3-MIP", "ManagerStoreApp-Proiect3-MIP\ManagerStoreApp-Proiect3-MIP.csproj", "{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shop.data", "Shop.data\Shop.data.csproj", "{A66794CA-D195-4A0B-811A-0B601F2EB00D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3860DEEE-4F4D-4BD1-975D-9440E4F52A36}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{A66794CA-D195-4A0B-811A-0B601F2EB00D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A66794CA-D195-4A0B-811A-0B601F2EB00D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A66794CA-D195-4A0B-811A-0B601F2EB00D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A66794CA-D195-4A0B-811A-0B601F2EB00D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4FE25880-893B-4979-A6CA-FC1BA8B7B1A7}
+	EndGlobalSection
+EndGlobal

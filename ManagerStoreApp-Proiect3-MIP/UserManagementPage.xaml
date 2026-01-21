@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ManagerStoreApp_Proiect3_MIP.UserManagementPage"
+             Title="Admin - Utilizatori">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Label Text="Utilizatori actuali:" FontAttributes="Bold" />
+
+        <SearchBar x:Name="UserSearchBar" 
+           Placeholder="Caută utilizator..." 
+           TextChanged="OnUserSearchTextChanged" 
+           BackgroundColor="#333333" 
+           TextColor="White" />
+        
+        <ListView x:Name="UsersListView" 
+          ItemSelected="OnItemSelected" 
+          HeightRequest="250" 
+          BackgroundColor="#333333">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextCell Text="{Binding Username}" 
+                      Detail="{Binding Role}" 
+                      TextColor="White" 
+                      DetailColor="Gray" />
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <BoxView HeightRequest="2" Color="Gray" Margin="0,10" />
+
+        <Label Text="Adaugă utilizator nou:" FontAttributes="Bold" />
+        <Entry x:Name="UserEntry" Placeholder="Nume utilizator" />
+        <Entry x:Name="PassEntry" Placeholder="Parola" IsPassword="True" />
+
+        <Picker x:Name="RolePicker" 
+        Title="Alege Rolul" 
+        TitleColor="Gray" 
+        TextColor="White" 
+        BackgroundColor="#333333">
+            <Picker.Items>
+                <x:String>Administrator</x:String>
+                <x:String>Utilizator Simplu</x:String>
+            </Picker.Items>
+            </Picker>
+
+            <Button Text="Salvează Utilizator" Clicked="OnSaveClicked" BackgroundColor="White" FontAttributes="Bold" />
+        <Button Text="Șterge Selectat" Clicked="OnDeleteClicked" BackgroundColor="White" FontAttributes="Bold"/>
+        <Button Text="Actualizează Date (Selectat)" 
+        Clicked="OnUpdateClicked" 
+        BackgroundColor="Black" 
+        TextColor="White" 
+                FontAttributes="Bold"/>
+
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ManagerStoreApp_Proiect3_MIP.MainPage"
+             Title="Meniu Principal">
+
+    <VerticalStackLayout Spacing="20" Padding="200" VerticalOptions="Center">
+        <Image Source="shopmanagericon.png"
+       HeightRequest="300"
+       HorizontalOptions="Center"
+       VerticalOptions="Start"
+       Margin="0,-150,0,150"/>
+
+        <Label Text="Bine ai venit!" FontSize="24" HorizontalOptions="Center" FontAttributes="Bold" />
+
+        <Button Text="Gestionare Produse" HeightRequest="60" BackgroundColor="white" Clicked="OnProductsClicked"/>
+        <Button Text="Gestionare Categorii" HeightRequest="60" BackgroundColor="White" Clicked="OnCategoriesClicked" />
+
+        <Button x:Name="AdminButton" 
+                Text="Management Utilizatori" 
+                Clicked="OnAdminClicked" 
+                HeightRequest="60" 
+                BackgroundColor="Black"
+                TextColor="White"
+                IsVisible="False" />
+        <Button Text="Deconectare" Clicked="OnLogoutClicked" TextColor="White" BackgroundColor="Transparent" />
+
+    </VerticalStackLayout>
+</ContentPage>
